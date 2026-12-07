@@ -1,0 +1,94 @@
+{
+  "chessboard": {
+    "cols": 9,
+    "rows": 6,
+    "square_size_cm": 2.5
+  },
+  "paths": {
+    "calib_left": "calib_images/left",
+    "calib_right": "calib_images/right",
+    "video_left": "videos/rekaman_right.mp4",
+    "video_right": "videos/rekaman_left.mp4",
+    "video_sbs": null,
+    "params_dir": "params",
+    "output_dir": "output"
+  },
+  "calibration": {
+    "subpix_win": 11,
+    "max_view_error_px": 1.0,
+    "min_valid_pairs": 15,
+    "use_sb_detector": false
+  },
+  "rectification": {
+    "alpha": 0.8,
+    "line_spacing_px": 40,
+    "n_chessboard_eval": 10,
+    "orb_ratio": 0.75,
+    "orb_dy_tol_px": 1.5,
+    "sample_frame": 30
+  },
+  "disparity": {
+    "scale": 0.5,
+    "z_min_cm": 100.0,
+    "block_size": 5,
+    "mode": "SGBM_3WAY",
+    "uniqueness_ratio": 10,
+    "speckle_window": 100,
+    "speckle_range": 2,
+    "disp12_max_diff": 1,
+    "pre_filter_cap": 63,
+    "lr_check": true,
+    "lr_max_diff_px": 1.0
+  },
+  "subject": {
+    "init_frame": 30,
+    "search_expand": 0.15,
+    "torso_x": [
+      0.35,
+      0.65
+    ],
+    "torso_y": [
+      0.25,
+      0.55
+    ],
+    "depth_band_cm": 40.0,
+    "morph_open": 5,
+    "morph_close": 15,
+    "min_area_px": 15000,
+    "min_run_px": 5,
+    "edge_margin_px": 3,
+    "floor_ransac_iter": 300,
+    "floor_tol_cm": 4.0,
+    "floor_min_inliers": 100,
+    "floor_bottom_frac": 0.25,
+    "floor_cut_frac": 0.15
+  },
+  "object": {
+    "depth_band_cm": 25.0,
+    "roi_expand": 0.10,
+    "tracker": "MIL",
+    "template_min_score": 0.65,
+    "template_search_margin_px": 50,
+    "grabcut_iter": 3,
+    "exclude_skin": true,
+    "skin_cr": [
+      133,
+      173
+    ],
+    "skin_cb": [
+      77,
+      127
+    ],
+    "min_area_px": 120
+  },
+  "processing": {
+    "start_frame": 0,
+    "end_frame": null,
+    "step": 1,
+    "show_gui": true
+  },
+  "aggregation": {
+    "mad_k": 3.0,
+    "min_valid_frames": 10
+  }
+}

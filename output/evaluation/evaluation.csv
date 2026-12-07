@@ -1,0 +1,3 @@
+besaran,ground_truth_cm,hasil_program_median_cm,std_cm,iqr_cm,n_valid,error_absolut_cm,error_relatif_persen
+Tinggi Subjek (Metode A),175.00,175.40,1.39,2.20,112,0.40,0.23
+Tinggi Objek,23.50,24.10,0.30,0.40,100,0.60,2.55

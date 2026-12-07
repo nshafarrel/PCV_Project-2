@@ -1,0 +1,17 @@
+=== LAPORAN STEREO RECTIFICATION (TAHAP 2) ===
+Status Kriteria (mean |dy| < 1.0 px): LULUS
+Intrinsik Baru -> f=2351.61 px, cx=769.92, cy=627.14, B=10.7318 cm
+
+1. Evaluasi Kuantitatif pada Sudut Chessboard Ter-rektifikasi:
+   Jumlah pasangan / titik : 10 pasang / 540 titik
+   Mean |yL - yR|          : 0.3790 px
+   Median |yL - yR|        : 0.2713 px
+   P95 |yL - yR|           : 1.4768 px
+   Max |yL - yR|           : 2.0659 px
+
+2. Evaluasi Korespondensi Fitur ORB pada Frame Video #30:
+   Jumlah kecocokan valid  : 129
+   Median |dy|             : 0.91998291015625
+   Persentase |dy| <= 1.5px: 79.84%
+
+Artefak Visual: before_after.png, orb_matches.png

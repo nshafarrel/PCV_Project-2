@@ -1,0 +1,25 @@
+{
+  "init_frame": 364,
+  "subject_roi": null,
+  "object_roi": null,
+  "subject_line": [
+    [
+      611.4,
+      635.4
+    ],
+    [
+      629.7,
+      245.7
+    ]
+  ],
+  "object_line": [
+    [
+      546.4,
+      317.0
+    ],
+    [
+      546.4,
+      364.7
+    ]
+  ]
+}

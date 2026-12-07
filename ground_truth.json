@@ -1,0 +1,11 @@
+{
+  "subject_height_cm": 175.0,
+  "subject_distance_cm": null,
+  "object": {
+    "name": "Kaleng Biskuit Khong Guan",
+    "panjang_cm": null,
+    "lebar_cm": null,
+    "tinggi_cm": 23.5
+  },
+  "catatan": "Diukur manual menggunakan meteran dan penggaris (tinggi subjek 175 cm, tinggi objek 23.5 cm)."
+}

@@ -9,7 +9,6 @@ import time
 import cv2
 import numpy as np
 
-
 # --- PENGATURAN STEREO CAMERA ---
 INDEKS_KIRI = 1
 INDEKS_KANAN = 2

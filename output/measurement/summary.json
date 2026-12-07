@@ -1,0 +1,67 @@
+{
+  "n_total_frame": 128,
+  "n_frame_subjek_terpotong": 0,
+  "resolusi_kedalaman_subjek_cm": 51.898407481362774,
+  "resolusi_kedalaman_objek_cm": 44.320358931971064,
+  "catatan_keterbatasan": [
+    "Tinggi/tebal objek terukur (24.10 cm) berada di bawah resolusi kedalaman (44.32 cm/px)."
+  ],
+  "metrik": {
+    "z_subjek_cm": {
+      "median": 1144.45,
+      "std": 9.73503908248445,
+      "iqr": 8.699999999999818,
+      "n_valid": 80,
+      "n_total": 128,
+      "cukup": true
+    },
+    "tinggi_metode_a_cm": {
+      "median": 175.4,
+      "std": 1.389252432579684,
+      "iqr": 2.1999999999999886,
+      "n_valid": 112,
+      "n_total": 128,
+      "cukup": true
+    },
+    "tinggi_metode_b_cm": {
+      "median": null,
+      "std": null,
+      "iqr": null,
+      "n_valid": 0,
+      "n_total": 128,
+      "cukup": false
+    },
+    "z_objek_cm": {
+      "median": 1057.6,
+      "std": 11.65951220903949,
+      "iqr": 13.174999999999955,
+      "n_valid": 92,
+      "n_total": 128,
+      "cukup": true
+    },
+    "panjang_objek_cm": {
+      "median": 24.1,
+      "std": 0.29963144027287947,
+      "iqr": 0.40000000000000213,
+      "n_valid": 100,
+      "n_total": 128,
+      "cukup": true
+    },
+    "lebar_objek_cm": {
+      "median": null,
+      "std": null,
+      "iqr": null,
+      "n_valid": 0,
+      "n_total": 128,
+      "cukup": false
+    },
+    "tinggi_objek_cm": {
+      "median": 24.1,
+      "std": 0.29963144027287947,
+      "iqr": 0.40000000000000213,
+      "n_valid": 100,
+      "n_total": 128,
+      "cukup": true
+    }
+  }
+}

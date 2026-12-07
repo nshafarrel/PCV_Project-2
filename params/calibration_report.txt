@@ -1,0 +1,7 @@
+=== LAPORAN KALIBRASI STEREO CAMERA (SUMBER: legacy_stereo_calib) ===
+Sumber Asli       : params/legacy_stereo_calib (1920x1080, T dalam mm)
+Skala Target      : 1280 x 720 px (T dikonversi ke cm)
+Baseline          : 10.7318 cm
+K1 fx, fy         : 2358.16, 2322.81 | cx, cy: 957.63, 543.60
+K2 fx, fy         : 2342.94, 2267.71 | cx, cy: 994.06, 713.07
+T (cm)            : [-10.6824  -0.0341  -1.0282]
