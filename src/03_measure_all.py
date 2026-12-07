@@ -16,7 +16,7 @@ INDEKS_KIRI = 1
 INDEKS_KANAN = 2
 LEBAR_SISI = 1280
 TINGGI_SISI = 720
-FPS_TARGET = 20.0
+FPS_TARGET = 30.0
 
 FILE_KALIBRASI = "params/stereo_params.npz"
 FILE_BUKTI_RECT = "output/rectification_proof.png"
@@ -24,11 +24,11 @@ FILE_VIDEO_OUT = "output/hasil_pengukuran.mp4"
 FILE_CSV_OUT = "output/hasil_pengukuran.csv"
 
 # Parameter segmentasi subjek dan objek (mudah disesuaikan)
-JARAK_MIN_CM = 250.0
-JARAK_MAKS_CM = 550.0
+JARAK_MIN_CM = 200.0
+JARAK_MAKS_CM = 350.0
 ROI_X_MIN = 620
 ROI_X_MAX = 860
-ROI_Y_MAX = 685
+ROI_Y_MAX = 625
 LUAS_MIN_SUBJEK = 15000
 HSV_BAWAH = np.array([0, 0, 0])
 HSV_ATAS = np.array([180, 120, 120])
